@@ -730,7 +730,7 @@ namespace xyLOGIX.Core.Assemblies.Info
             /// not possible.
             /// </returns>
             /// <remarks>
-            /// This library can be called either from a unit test, or from a EXE.
+            /// This library can be called either from a unit test, or from an EXE.
             /// <para />
             /// We basically ask the calling assembly whether its pathname ends with
             /// <c>Tests.dll</c>. If affirmative, then the return value of the
