@@ -21,7 +21,7 @@
     <Prefer32Bit>false</Prefer32Bit>
     <SkipPostSharp>False</SkipPostSharp>
     <DocumentationFile>bin\x86\Debug\xyLOGIX.Core.Assemblies.Info.xml</DocumentationFile>
-    <NoWarn>1591, 1587, 1580, 1584</NoWarn>
+    <NoWarn>CS1591;CS1587;CS1580;CS1584;IDE0051</NoWarn>
     <WarningLevel>0</WarningLevel>
     <IntermediateOutputPath>C:\Users\BRIANH~1\AppData\Local\Temp\vs911E.tmp\x86\Debug\</IntermediateOutputPath>
   </PropertyGroup>
@@ -37,7 +37,7 @@
     <Prefer32Bit>false</Prefer32Bit>
     <SkipPostSharp>False</SkipPostSharp>
     <DocumentationFile>bin\x86\Release\xyLOGIX.Core.Assemblies.Info.xml</DocumentationFile>
-    <NoWarn>1591, 1587, 1580, 1584</NoWarn>
+    <NoWarn>CS1591;CS1587;CS1580;CS1584;IDE0051</NoWarn>
     <WarningLevel>0</WarningLevel>
     <IntermediateOutputPath>C:\Users\BRIANH~1\AppData\Local\Temp\vs911E.tmp\x86\Release\</IntermediateOutputPath>
   </PropertyGroup>
@@ -64,7 +64,7 @@
     <OutputPath>bin\x64\Debug\</OutputPath>
     <DefineConstants>DEBUG;TRACE</DefineConstants>
     <DocumentationFile>bin\x64\Debug\xyLOGIX.Core.Assemblies.Info.xml</DocumentationFile>
-    <NoWarn>1591, 1587, 1580, 1584</NoWarn>
+    <NoWarn>CS1591;CS1587;CS1580;CS1584;IDE0051</NoWarn>
     <WarningLevel>0</WarningLevel>
     <DebugType>full</DebugType>
     <PlatformTarget>x64</PlatformTarget>
@@ -76,7 +76,7 @@
     <OutputPath>bin\x64\Release\</OutputPath>
     <DefineConstants>TRACE</DefineConstants>
     <DocumentationFile>bin\x64\Release\xyLOGIX.Core.Assemblies.Info.xml</DocumentationFile>
-    <NoWarn>1591, 1587, 1580, 1584</NoWarn>
+    <NoWarn>CS1591;CS1587;CS1580;CS1584;IDE0051</NoWarn>
     <Optimize>true</Optimize>
     <WarningLevel>0</WarningLevel>
     <DebugType>pdbonly</DebugType>
