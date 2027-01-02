@@ -494,7 +494,7 @@ This method has no parameters.
 
 ##### Remarks
 
-This library can be called either from a unit test, or from a EXE.
+This library can be called either from a unit test, or from an EXE.
 
 
 
